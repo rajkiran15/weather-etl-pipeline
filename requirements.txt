@@ -1,0 +1,69 @@
+# ================================================================
+# PYTHON DEPENDENCIES FOR WEATHER PIPELINE
+# ================================================================
+# Install these with: pip install -r requirements.txt
+
+# Core ETL Dependencies
+# ----------------------------------------------------------------
+requests==2.31.0          # For making API calls to OpenWeather
+pandas==2.1.0             # For data transformation and manipulation
+sqlalchemy==2.0.21        # For database operations
+python-dotenv==1.0.0      # For loading environment variables from .env
+
+# Orchestration (Optional - only needed for Airflow)
+# ----------------------------------------------------------------
+# apache-airflow==2.7.0   # Uncomment if you want to use Airflow
+                          # Warning: Airflow has many dependencies, 
+                          # so only install if you need it
+
+# ================================================================
+# INSTALLATION INSTRUCTIONS
+# ================================================================
+# 
+# Step 1: Create virtual environment
+# python -m venv venv
+# 
+# Step 2: Activate virtual environment
+# Mac/Linux:   source venv/bin/activate
+# Windows:     venv\Scripts\activate
+# 
+# Step 3: Install dependencies
+# pip install -r requirements.txt
+# 
+# Step 4: Verify installation
+# python -c "import pandas; print('✓ All dependencies installed!')"
+# 
+# ================================================================
+# WHY THESE VERSIONS?
+# ================================================================
+# 
+# requests 2.31.0:
+# - Stable, widely used for HTTP requests
+# - Has security patches for SSL/TLS
+# 
+# pandas 2.1.0:
+# - Latest stable version with performance improvements
+# - Compatible with Python 3.8+
+# 
+# sqlalchemy 2.0.21:
+# - Modern API with better type hints
+# - Works with SQLite, PostgreSQL, MySQL
+# 
+# python-dotenv 1.0.0:
+# - Simple, no breaking changes
+# - Standard for managing environment variables
+# 
+# ================================================================
+# UPGRADING DEPENDENCIES
+# ================================================================
+# 
+# Check for updates:
+# pip list --outdated
+# 
+# Upgrade specific package:
+# pip install --upgrade pandas
+# 
+# Upgrade all:
+# pip install --upgrade -r requirements.txt
+# 
+# ================================================================
